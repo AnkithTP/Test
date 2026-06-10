@@ -1,0 +1,3 @@
+Revise python basics
+Practise file handling
+complete mini project

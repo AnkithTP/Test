@@ -1,0 +1,9 @@
+student Marks Report
+==============================
+Asha:85-PASS
+Ravi:42-PASS
+Meena:76-PASS
+John:31-FAIL
+Fathima:91-PASS
+------------------------------
+Class Average:65.00
