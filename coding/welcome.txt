@@ -1,0 +1,4 @@
+welcome to python file handling. 
+this file is created using python 
+student name:Ankith
+course:MCA
